@@ -1,0 +1,24 @@
+{
+  "name": "nbt-carplay-macos",
+  "version": "1.0.0",
+  "description": "Open SSH and install Android Auto + CarPlay on an original BMW NBT (iDrive 4) from macOS/Linux over an ENET cable. Thin wrapper around the myNBT Apps Manager modules.",
+  "license": "GPL-3.0-only",
+  "type": "commonjs",
+  "bin": {
+    "nbt-ssh-state": "src/ssh-state.js",
+    "nbt-unlock-ssh": "src/unlock-ssh.js",
+    "nbt-close-ssh": "src/close-ssh.js",
+    "nbt-install-carplay": "src/install-carplay.js",
+    "nbt-restart": "src/restart.js"
+  },
+  "scripts": {
+    "state": "node src/ssh-state.js",
+    "unlock": "node src/unlock-ssh.js",
+    "close": "node src/close-ssh.js",
+    "install-carplay": "node src/install-carplay.js",
+    "restart": "node src/restart.js"
+  },
+  "dependencies": {
+    "ssh2": "^1.17.0"
+  }
+}

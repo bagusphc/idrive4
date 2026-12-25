@@ -1,0 +1,6 @@
+node_modules/
+myNBT-iD4-Apps/
+ssh-state/
+*.zip
+downloads/
+.DS_Store
