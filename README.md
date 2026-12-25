@@ -14,6 +14,10 @@ This is a thin command-line wrapper around the open-source **[myNBT Apps Manager
 
 Wired CarPlay works out of the box after install. **Wireless** needs extra hardware (a supported USB Wi-Fi stick or a Radxa ZERO 3W bridge board) — see [NOTES.md](NOTES.md).
 
+### Permanent SSH (optional) — [`ssh-patch/`](ssh-patch/)
+
+The ENET unlock above is temporary (gone on reboot). For **permanent** root SSH on **port 31** that survives reboots, there's a USB HU Tool patch in [`ssh-patch/`](ssh-patch/) — copy its `.BIN` to a FAT32 stick and run the iDrive software-update. It's independent of CarPlay (CarPlay persists on its own either way). See [ssh-patch/README.md](ssh-patch/README.md), including how to turn it off and its firewall caveat.
+
 ## Requirements
 
 - An **original NBT** head unit (iDrive 4). Not EVO.
